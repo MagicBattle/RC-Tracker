@@ -3562,6 +3562,51 @@
           "updatedAt": null
         }
       ]
+    },
+    {
+      "date": "2026-12-30",
+      "fetchedAt": "2026-12-30T23:34:14.970Z",
+      "prices": {
+        "622770": 243.54,
+        "630687": 266.44,
+        "630688": 274.45,
+        "644282": 192.48,
+        "648415": 195.83,
+        "654135": 222.69,
+        "668497": 351.58,
+        "672394": 170.78,
+        "672404": 105.53
+      },
+      "sources": [
+        {
+          "group": 23821,
+          "updatedAt": null
+        },
+        {
+          "group": 24541,
+          "updatedAt": null
+        },
+        {
+          "group": 24325,
+          "updatedAt": null
+        },
+        {
+          "group": 24326,
+          "updatedAt": null
+        },
+        {
+          "group": 24448,
+          "updatedAt": null
+        },
+        {
+          "group": 24380,
+          "updatedAt": null
+        },
+        {
+          "group": 24587,
+          "updatedAt": null
+        }
+      ]
     }
   ]
 }
